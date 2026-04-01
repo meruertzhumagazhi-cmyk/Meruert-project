@@ -1,0 +1,311 @@
+body,h1,h2,h3,h4,h5,h6 {
+    font-family: "Raleway", sans-serif
+}
+
+body, html {
+  height: 100%;
+  line-height: 1.8;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+iframe, img, video {
+  max-width: 100%;
+  display: block;
+}
+
+/* Full height image header */
+.bgimg-1 {
+  background-position: center;
+  background-size: cover;
+  background-image: url("images/clothes.jpg");
+  min-height: 100%;
+}
+
+.w3-bar .w3-button {
+  padding: 16px;
+}
+
+.header-content {
+  padding: 48px;
+}
+
+.section-padding {
+  padding: 80px 16px;
+}
+@media (max-width: 600px) {
+  .section-padding {
+    padding: 40px 12px;
+  }
+}
+
+.hero-social {
+  padding: 24px 48px;
+}
+.features {
+   margin-top: 64px; 
+}
+
+.feature-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.team-row {
+  margin-top: 64px;
+}
+
+.title-desktop {
+    font-size:72px;
+    font-weight:700;
+    letter-spacing: 1px;
+}
+.title-mobile{
+    font-size: 47px;
+    font-weight:600;
+    display: none; 
+}
+
+.title-subtitle{
+    font-size:24px;
+    opacity: 1;
+}
+/* Tablet adjustments */
+@media (max-width: 992px) {
+  .title-desktop {
+    font-size: 56px;
+  }
+
+  .title-subtitle {
+    font-size: 20px;
+  }
+}
+/* Phone adjustments */
+@media (max-width: 600px) {
+  .title-mobile {
+    font-size: 32px;
+    display: block;
+  }
+
+  .title-subtitle {
+    font-size: 18px;
+  }
+  .title-desktop {
+    display: none;
+  }
+
+}
+
+.team-img {
+  width: 100%;
+  display: block;
+  border-radius: 4px; 
+}
+
+.marketplace-row {
+  margin-top: 64px;
+}
+
+/* Skill progress bars */
+.skill-bar {
+  height: 28px;
+  line-height: 28px;
+  font-weight: 600;
+}
+
+.skill-90 {
+  width: 90%;
+}
+
+.skill-85 {
+  width: 85%;
+}
+
+.skill-75 {
+  width: 75%;
+}
+/* Pricing Options Section */
+.pricing-row {
+  margin-top: 64px;
+}
+/* Contacts and Registration Section */
+.contact-inner {
+  margin-top: 48px;
+}
+
+.contact-map {
+  border: 0;
+  margin-top: 48px;
+  width: 100%;
+  height: 350px;
+}
+/* Marketplace product images */
+.product-img {
+  width: 100%;
+  height: 350px;       
+  object-fit: cover;   
+  border-radius: 8px; 
+}
+/* Images adjucted to different screens */ 
+
+@media (max-width: 600px) {
+  .product-img { height: 220px; }
+}
+@media (max-width: 992px) {
+  .product-img { height: 280px; }
+}
+
+.section-divider {
+  border: 0;
+  border-top: 1px solid #ddd;
+  margin: 0;
+}
+
+/* table + caption + th requirement */
+.plan-table {
+  position: static;
+  width: 100%;
+  max-width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+.plan-table caption {
+  caption-side: top;
+  padding: 10px 0;
+  font-weight: 700;
+}
+.plan-table th, .plan-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+.plan-table th {
+  background: #f3f3f3;
+}
+
+/* input selector */
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+  border-radius: 8px;
+  outline: none;
+}
+
+/* Navigation bar on the top underlines pseudo-class example */
+.w3-bar a:hover {
+  text-decoration: underline;
+}
+
+/* pseudo-element example of About Section (Responsive....)*/
+.feature-title::before {
+  content: "✶";
+}
+.w3-button:hover {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+/* Video styling*/
+.video-box {
+  position: relative;
+  width: 80%;
+  max-width: 900px;
+  margin: auto;
+  aspect-ratio: 16 / 9;  
+}
+
+.video-box video {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+@media (max-width: 600px) {
+  .video-box {
+    max-width: 100%;
+    margin: 8px;
+  }
+}
+
+.chanel::after
+{
+ content:"!";
+}
+/*Specificity example #last (id) wins over .spanClass (class) and p > span (element selector) */
+#last {
+  color: rgb(210, 24, 24);
+  font-size:20px;
+}
+
+.spanClass {
+  color: rgb(0, 255, 162);
+}
+
+p> span {
+  color: rgb(226, 202, 26);
+}
+
+/* Float usage */
+.float-img {
+  float: left;
+  width: 40%;
+  margin: 0 16px 16px 0;
+  border-radius: 8px;
+}
+
+/* Clear float */
+.float-demo::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+/*For other devices don't wrap img full screen*/
+@media (max-width: 600px){
+  .float-img{
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 12px 0;
+  }
+}
+/* Flexbox row */
+.flexbox {
+  display: flex;
+  justify-content: center; /* center row */
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Each item and phone adjustment */
+.item {
+  width:30%; 
+  max-width: 300px;
+}
+@media (max-width: 600px){
+  .item { width: 40%; max-width: 350px; } /* 2 in row */ 
+}
+.item img {
+  width: 100%;
+  border-radius: 8px;
+}
+/*Inheritance example*/
+.graphtext {
+  color: #042259;
+}
+
+.graphtext p {
+  font-size: 18px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 10px;
+}
+/* java eventlistener */ 
+.dark {
+  background-color: black;
+  color: white;
+}
+/* java by class change background*/ 
+.highlight {
+  background-color: pink;
+}
